@@ -1,0 +1,675 @@
+{
+  "condition_mappings": {
+    "addison's disease": {
+      "condition_name": "Addison's Disease",
+      "icd_codes": [
+        "E27.1"
+      ],
+      "diagnostic_basket": {
+        "items": [
+          {
+            "description": "U & E only",
+            "code": "4171",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Creatinine",
+            "code": "4032 or\n4221 or\n4223",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Cortisol level",
+            "code": "4499",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "ACTH stimulation testing",
+            "code": "4523",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      },
+      "ongoing_management_basket": {
+        "items": [
+          {
+            "description": "U & E only",
+            "code": "4171",
+            "coverage_count": 3,
+            "specialist_coverage": 1
+          },
+          {
+            "description": "Creatinine",
+            "code": "4032 or\n4221 or\n4223",
+            "coverage_count": 3,
+            "specialist_coverage": null
+          }
+        ]
+      }
+    },
+    "diabetes insipidus": {
+      "condition_name": "Diabetes Insipidus",
+      "icd_codes": [
+        "E23.2",
+        "N25.1"
+      ],
+      "diagnostic_basket": {
+        "items": [
+          {
+            "description": "U & E only",
+            "code": "4171",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Creatinine",
+            "code": "4032 or\n4221 or\n4223",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Osmolality: Serum or urine",
+            "code": "4093",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      },
+      "ongoing_management_basket": {
+        "items": [
+          {
+            "description": "U & E only",
+            "code": "4171",
+            "coverage_count": 3,
+            "specialist_coverage": 1
+          },
+          {
+            "description": "Creatinine",
+            "code": "4032 or\n4221 or\n4223",
+            "coverage_count": 3,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Osmolality: Serum or urine",
+            "code": "4093",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      }
+    },
+    "diabetes mellitus type 1": {
+      "condition_name": "Diabetes Mellitus Type 1",
+      "icd_codes": [
+        "G59.0",
+        "G63.2",
+        "E10.0",
+        "E10.1",
+        "E10.2+I79.2*",
+        "E10.2+N08.3*",
+        "E10.3+H28.0*",
+        "E10.3+H36.0*",
+        "E10.3",
+        "E10.3+I79.2*",
+        "E10.4+G59.0*",
+        "E10.4+G63.2*",
+        "E10.4",
+        "E10.4+G73.0*",
+        "E10.4+G99.0*",
+        "E10.4+I79.2*",
+        "E10.5",
+        "E10.6",
+        "E10.6+I79.2*",
+        "E10.6+M14.2*",
+        "E10.6+M14.6*",
+        "E10.7",
+        "E10.7+I79.2*",
+        "E10.8",
+        "E10.8+I79.2*",
+        "E10.9",
+        "E10.9+I79.2*",
+        "E12.0",
+        "E12.1",
+        "E12.2+I79.2*",
+        "E12.2+N08.3*",
+        "E12.3+H28.0*",
+        "E12.3",
+        "E12.3+H36.0*",
+        "E12.3+I79.2*",
+        "E12.4+G59.0*",
+        "E12.4+G63.2*",
+        "E12.4",
+        "E12.4+G73.0*",
+        "E12.4+G99.0*",
+        "E12.4+I79.2*",
+        "E12.5",
+        "E12.5+I79.2*",
+        "E12.6",
+        "E12.6+I79.2*",
+        "E12.6+M14.2*",
+        "E12.6+M14.6*",
+        "E12.7",
+        "E12.7+I79.2*",
+        "E12.8",
+        "E12.8+I79.2*",
+        "E12.9",
+        "E12.9+I79.2*",
+        "E13.2+I79.2*",
+        "E13.3",
+        "E13.3+H28.0*",
+        "E13.3+H36.0*",
+        "E13.3+I79.2*",
+        "E13.4",
+        "E13.4+G63.2*",
+        "E13.4+I79.2*",
+        "E13.6+I79.2*",
+        "E13.7+I79.2*",
+        "E13.8+I79.2*",
+        "E13.9+I79.2*",
+        "E14.2+I79.2*",
+        "E14.2+N08.3*",
+        "E14.3",
+        "E14.3+H28.0*",
+        "E14.3+H36.0*",
+        "E14.3+I79.2*",
+        "E14.4",
+        "E14.4+G63.2*",
+        "E14.4+I79.2*",
+        "E14.6+I79.2*",
+        "E14.7+I79.2*",
+        "E14.8+I79.2*",
+        "E14.9+I79.2*",
+        "O24.0",
+        "O24.2",
+        "O24.3",
+        "O24.4",
+        "O24.9"
+      ],
+      "diagnostic_basket": {
+        "items": [
+          {
+            "description": "ECG \u2013\nElectrocardiogram",
+            "code": "1232 or\n1233 or\n1236",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Microalbuminuria",
+            "code": "4261 or\n4262",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Urine analysis (dipstick)",
+            "code": "4188",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "LDL cholesterol",
+            "code": "4026",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "HDL cholesterol",
+            "code": "4028",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Total cholesterol",
+            "code": "4027",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Triglycerides",
+            "code": "4147",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "U & E only",
+            "code": "4171",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Serum creatinine",
+            "code": "4032 or\n4223",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Urine creatinine",
+            "code": "4221",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Two-hour glucose- OGTT",
+            "code": "4049",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Glucose \u2013\nrandom/fasting",
+            "code": "4057",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      },
+      "ongoing_management_basket": {
+        "items": [
+          {
+            "description": "ECG \u2013\nElectrocardiogram",
+            "code": "1232 or\n1233 or\n1236",
+            "coverage_count": 1,
+            "specialist_coverage": 1
+          },
+          {
+            "description": "Microalbuminuria",
+            "code": "4261 or\n4262",
+            "coverage_count": 2,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Urine analysis (dipstick)",
+            "code": "4188",
+            "coverage_count": 4,
+            "specialist_coverage": null
+          },
+          {
+            "description": "LDL cholesterol",
+            "code": "4026",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "HDL cholesterol",
+            "code": "4028",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Total cholesterol",
+            "code": "4027",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Triglycerides",
+            "code": "4147",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "U & E only",
+            "code": "4171",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Serum creatinine",
+            "code": "4032 or\n4223",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Urine creatinine",
+            "code": "4221",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "HbA1c",
+            "code": "4064",
+            "coverage_count": 4,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Tonometry",
+            "code": "3014",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Basic capital equipped in own rooms by ophthalmologists",
+            "code": "3009",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Dietitian",
+            "code": "84200 or\n84201 or\n84202 or\n84203 or\n84204 or\n84205",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Fundus examination",
+            "code": "3003 or\n3004 or\n3027",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Podiatrist",
+            "code": "68301 or\n68302 or\n68303 or\n68304 or",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Diabetes Educator",
+            "code": "DFSC1",
+            "coverage_count": 0,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Diabetes Educator",
+            "code": "DEDUT or DEDU1",
+            "coverage_count": 2,
+            "specialist_coverage": null
+          }
+        ]
+      }
+    },
+    "diabetes mellitus type 2": {
+      "condition_name": "Diabetes Mellitus Type 2",
+      "icd_codes": [
+        "E11.0",
+        "E11.1",
+        "E11.2+I79.2*",
+        "E11.2+N08.3*",
+        "E11.3+H28.0*",
+        "E11.3+H36.0*",
+        "E11.3+I79.2*",
+        "E11.4+G59.0*",
+        "E11.4+G63.2*",
+        "E11.4+G73.0*",
+        "E11.4+G99.0*",
+        "E11.4+I79.2*",
+        "E11.5",
+        "E11.5+I79.2*",
+        "E11.6",
+        "E11.6+I79.2*",
+        "E11.6+M14.2*",
+        "E11.6+M14.6*",
+        "E11.7",
+        "E11.7+I79.2*",
+        "E11.8",
+        "E11.8+I79.2*",
+        "E11.9",
+        "E11.9+I79.2*",
+        "E12.0",
+        "E12.1",
+        "E12.2+N08.3*",
+        "E12.3+H28.0*",
+        "E12.3+H36.0*",
+        "E12.4+G59.0*",
+        "E12.4+G63.2*",
+        "E12.4+G73.0*",
+        "E12.4+G99.0*",
+        "E12.5",
+        "E12.5+I79.2*",
+        "E12.6",
+        "E12.6+M14.2*",
+        "E12.6+M14.6*",
+        "E12.7",
+        "E12.8",
+        "E12.9",
+        "O24.1",
+        "O24.2",
+        "O24.3"
+      ],
+      "diagnostic_basket": {
+        "items": [
+          {
+            "description": "ECG \u2013\nElectrocardiogram",
+            "code": "1232 or\n1233 or\n1236",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Microalbuminuria",
+            "code": "4261 or\n4262",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "HDL cholesterol",
+            "code": "4028",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Total cholesterol",
+            "code": "4027",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "LDL cholesterol",
+            "code": "4026",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Triglycerides",
+            "code": "4147",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Urine analysis (dipstick)",
+            "code": "4188",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "U & E only",
+            "code": "4171",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Urine creatinine",
+            "code": "4221",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Glucose \u2013\nrandom/fasting",
+            "code": "4057",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Serum creatinine",
+            "code": "4032 or\n4223",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Two-hour glucose- OGTT",
+            "code": "4049",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      },
+      "ongoing_management_basket": {
+        "items": [
+          {
+            "description": "ECG \u2013\nElectrocardiogram",
+            "code": "1232 or\n1233 or\n1236",
+            "coverage_count": 1,
+            "specialist_coverage": 1
+          },
+          {
+            "description": "Microalbuminuria",
+            "code": "4261 or\n4262",
+            "coverage_count": 2,
+            "specialist_coverage": null
+          },
+          {
+            "description": "HDL cholesterol",
+            "code": "4028",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Total cholesterol",
+            "code": "4027",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "LDL cholesterol",
+            "code": "4026",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Triglycerides",
+            "code": "4147",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Urine analysis (dipstick)",
+            "code": "4188",
+            "coverage_count": 4,
+            "specialist_coverage": null
+          },
+          {
+            "description": "U & E only",
+            "code": "4171",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Urine creatinine",
+            "code": "4221",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "HbA1c",
+            "code": "4064",
+            "coverage_count": 4,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Serum creatinine",
+            "code": "4032 or\n4223",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Tonometry",
+            "code": "3014",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Basic capital equipped in own rooms by ophthalmologists",
+            "code": "3009",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Fundus examination",
+            "code": "3003 or\n3004 or\n3027",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Podiatrist",
+            "code": "68301 or\n68302 or\n68303 or\n68304 or",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Diabetes Educator",
+            "code": "DFSC1",
+            "coverage_count": 0,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Dietitian",
+            "code": "84200 or\n84201 or\n84202 or\n84203 or\n84204 or\n84205",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      }
+    },
+    "hypothyroidism": {
+      "condition_name": "Hypothyroidism",
+      "icd_codes": [
+        "E01.8",
+        "E02",
+        "E03.0",
+        "E03.0+G13.2*",
+        "E03.1",
+        "E03.1+G13.2*",
+        "E03.2",
+        "E03.2+G13.2*",
+        "E03.3",
+        "E03.3+G13.2*",
+        "E03.4",
+        "E03.4+G13.2*",
+        "E03.5",
+        "E03.5+G13.2*",
+        "E03.8",
+        "E03.8+G13.2*",
+        "E03.9",
+        "E03.9+G13.2*",
+        "E89.0"
+      ],
+      "diagnostic_basket": {
+        "items": [
+          {
+            "description": "Free thyroxine (FT4)",
+            "code": "4482",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Thyrotropin (TSH)",
+            "code": "4507",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Total cholesterol",
+            "code": "4027",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      },
+      "ongoing_management_basket": {
+        "items": [
+          {
+            "description": "Free thyroxine (FT4)",
+            "code": "4482",
+            "coverage_count": 2,
+            "specialist_coverage": 0
+          },
+          {
+            "description": "Thyrotropin (TSH)",
+            "code": "4507",
+            "coverage_count": 2,
+            "specialist_coverage": null
+          }
+        ]
+      }
+    }
+  },
+  "is_trained": true
+}
